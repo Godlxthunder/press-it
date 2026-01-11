@@ -13,7 +13,7 @@ from datetime import datetime, timezone, timedelta
 import bcrypt
 import jwt
 from emergentintegrations.llm.chat import LlmChat, UserMessage
-import asyncio
+import asynciodd
 import PyPDF2
 import io
 from docx import Document
